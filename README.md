@@ -28,7 +28,7 @@
 <h3 align="center">Steve "tumtum" Correia's Home Lab</h3>
 
   <p align="center">
-    project_description
+    Home Lab Documentation
     <br />
     <a href="https://github.com/tumtum73/homelab"><strong>Explore the docs »</strong></a>
     <br />
@@ -74,24 +74,14 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
-
-Here's a blank template to get started: To avoid retyping too much info. Do a search and replace with your text editor for the following: `github_username`, `repo_name`, `twitter_handle`, `linkedin_username`, `email_client`, `email`, `project_title`, `project_description`
+This is a repository to document the Home Lab based on a Medium article I read titled [Homelab #16: ExternalSecrets, DevSecOps, and GitOps](https://secnate.medium.com/homelab-16-externalsecrets-devsecops-and-gitops-0018c48eaa8c).  That was my starting point and this document will be updated as I implement the lab and enhance it.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
 ### Built With
-
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![Vue][Vue.js]][Vue-url]
-* [![Angular][Angular.io]][Angular-url]
-* [![Svelte][Svelte.dev]][Svelte-url]
-* [![Laravel][Laravel.com]][Laravel-url]
-* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
-* [![JQuery][JQuery.com]][JQuery-url]
+* [![VSCode][VSCode]][VSCode-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -197,7 +187,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
+Your Name - [@tumtum73](https://twitter.com/tumtum73) - tumtum73@gmail.com@tumtum73@gmail.com_client.com
 
 Project Link: [https://github.com/tumtum73/homelab](https://github.com/tumtum73/homelab)
 
@@ -229,12 +219,14 @@ Project Link: [https://github.com/tumtum73/homelab](https://github.com/tumtum73/
 [license-shield]: https://img.shields.io/github/license/tumtum73/homelab.svg?style=for-the-badge
 [license-url]: https://github.com/tumtum73/homelab/blob/master/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/linkedin_username
+[linkedin-url]: https://linkedin.com/in/tumtum73
 [product-screenshot]: images/screenshot.png
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/
 [React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
 [React-url]: https://reactjs.org/
+[VSCode]: https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=vscode&logoColor=61DAFB
+[VSCode-url]: https://code.visualstudio.com/docs/getstarted/overview
 [Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
 [Vue-url]: https://vuejs.org/
 [Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
