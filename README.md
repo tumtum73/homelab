@@ -177,7 +177,7 @@ Contributions are not welcome.  This is my project copied from someone else.  Yo
 <!-- LICENSE -->
 ## License
 
-Distributed under the MIT-0 License. See [LICENSE.txt](LICENSE.txt) for more information.
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
