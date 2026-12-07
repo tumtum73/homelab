@@ -91,36 +91,44 @@ This is a repository to document the Home Lab based on a Medium article I read t
 ## Getting Started
 
 This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
+To get a local copy up and running follow these simple example steps.  I am using a Windows System so my instructions pertain to that platform.
 
 ### Prerequisites
 
-This is an example of how to list things you need to use the software and how to install them.
-* npm
+* Windows Services for Linux (WSL)
   ```sh
-  npm install npm@latest -g
+  wsl --install
+  ```
+* K3s - in the WSL terminal
+  ```sh
+  curl -sfL https://get.k3s.io | sh -
+  ```
+* kubectl - next we want to configure the system to allow kubectl commands without requiring sudo access.  First, the "mkdir -p ~/.kube" command created the hidden .kube directory in my home folder. Then, the "sudo cp /etc/rancher/k3s/k3s.yaml ~/.kube/config' command copied the powerful original admin kubeconfig file into the ~/.kube/config directory. Then, the "sudo chown $USER:$USER ~/.kube/config" command changed the ownership of the file from root to my username — ensuring that I could read the file and run Kubernetes commands seamlessly without the sudo keyword.  Then list the file to ensure it is owned by you.
+  ```sh
+  mkdir -p ~/.kube
+  cp /etc/rancher/k3s/k3s.yaml ~/.kube/config
+  sudo chown $USER:$USER ~/.kube/config
+  ls -la ~/.kube/config
   ```
 
 ### Installation
 
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
+1. Clone the repo
    ```sh
    git clone https://github.com/tumtum73/homelab.git
    ```
-3. Install NPM packages
+2. Change git remote url to avoid accidental pushes to base project
    ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
-   ```
-5. Change git remote url to avoid accidental pushes to base project
-   ```sh
-   git remote set-url origin tumtum73/homelab
+   git remote set-url origin [your username/repo]
    git remote -v # confirm the changes
    ```
+3.  Install Helm Charts
+   ```sh
+   curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-4
+   chmod +x get_helm.sh
+   ./get_helm.sh
+   ```
+5. Kubernetes Secrets Operator - ToDo
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -154,16 +162,7 @@ See the [open issues](https://github.com/tumtum73/homelab/issues) for a full lis
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+Contributions are not welcome.  This is my project copied from someone else.  You are wlecome to copy/fork the project and identify issues you may find but I retain alkl discretion to incorporate or not.  Thank you in advance.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -178,7 +177,7 @@ Don't forget to give the project a star! Thanks again!
 <!-- LICENSE -->
 ## License
 
-Distributed under the MIT License. See `LICENSE.txt` for more information.
+Distributed under the MIT-0 License. See `[LICENSE.txt](LICENSE.txt)` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -187,24 +186,10 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@tumtum73](https://twitter.com/tumtum73) - tumtum73@gmail.com@tumtum73@gmail.com_client.com
-
+Your Name - [@tumtum73](https://twitter.com/tumtum73) - tumtum73@gmail.com
 Project Link: [https://github.com/tumtum73/homelab](https://github.com/tumtum73/homelab)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* []()
-* []()
-* []()
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
