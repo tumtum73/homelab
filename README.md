@@ -202,8 +202,8 @@ Project Link: [https://github.com/tumtum73/homelab](https://github.com/tumtum73/
 [stars-url]: https://github.com/tumtum73/homelab/stargazers
 [issues-shield]: https://img.shields.io/github/issues/tumtum73/homelab.svg?style=for-the-badge
 [issues-url]: https://github.com/tumtum73/homelab/issues
-[license-shield]: https://img.shields.io/github/license/tumtum73/homelab.svg?style=for-the-badge
-[license-url]: https://github.com/tumtum73/homelab/blob/main/LICENSE.txt
+[license-shield]: https://img.shields.io/github/license/tumtum73/homelab?style=for-the-badge
+[license-url]: https://github.com/tumtum73/homelab/blob/main/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/stephen-correia/
 [product-screenshot]: images/screenshot.png
