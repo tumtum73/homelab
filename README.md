@@ -186,7 +186,7 @@ Distributed under the MIT-0 License. See [LICENSE.txt](LICENSE.txt) for more inf
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@tumtum73](https://twitter.com/tumtum73) - tumtum73@gmail.com
+Your Name - [@tumtum73](https://twitter.com/tumtum73) - tumtum73@gmail.com <br/>
 Project Link: [https://github.com/tumtum73/homelab](https://github.com/tumtum73/homelab)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
