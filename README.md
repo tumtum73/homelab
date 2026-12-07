@@ -162,7 +162,7 @@ See the [open issues](https://github.com/tumtum73/homelab/issues) for a full lis
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions are not welcome.  This is my project copied from someone else.  You are wlecome to copy/fork the project and identify issues you may find but I retain alkl discretion to incorporate or not.  Thank you in advance.
+Contributions are not welcome.  This is my project copied from someone else.  You are welcome to copy/fork the project and identify issues you may find but I retain all discretion to incorporate or not.  Thank you in advance.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
